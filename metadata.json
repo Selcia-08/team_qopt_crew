@@ -1,0 +1,7 @@
+{
+  "name": "QuantumMiles Logistics Platform",
+  "description": "A hybrid classical-quantum platform for green last-mile delivery optimization, enabling multi-carrier collaboration and carbon-aware routing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
